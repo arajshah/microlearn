@@ -1,4 +1,7 @@
-/** Lightweight LaTeX → readable display tokens for React Native Text. */
+/**
+ * Lightweight LaTeX to readable display tokens for React Native Text.
+ * Maps Greek letters and common symbols to their display forms.
+ */
 
 const GREEK: Record<string, string> = {
   alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', zeta: 'ζ',
