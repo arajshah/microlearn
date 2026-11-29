@@ -1,3 +1,5 @@
+// Builds lesson diagrams from a text description.
+// Parses structured diagram JSON from AI output or a card field into a LessonDiagram.
 import { LessonDiagram, DiagramKind, DiagramNode, DiagramEdge } from '@/types/diagram';
 
 function asString(v: unknown): string | undefined {
