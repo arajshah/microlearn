@@ -1,3 +1,4 @@
+// Splits lesson text into plain-text and math segments for rendering.
 export type MathSegment = { type: 'text' | 'math'; content: string; block: boolean };
 
 const BLOCK_PATTERNS = [
