@@ -1,3 +1,4 @@
+// Markdown block shapes shared by the lesson renderer and the tutor panel.
 export type MarkdownBlock =
   | { type: 'heading'; level: 1 | 2 | 3; text: string }
   | { type: 'paragraph'; text: string }
