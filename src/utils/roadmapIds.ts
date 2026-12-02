@@ -1,3 +1,4 @@
+// Stable identifiers for roadmap lessons, units, and nodes.
 import { GeneratedRoadmap, RoadmapLessonNode, RoadmapUnit } from '@/types/roadmap';
 import { allRoadmapLessons } from '@/utils/roadmapProgress';
 
