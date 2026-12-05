@@ -1,3 +1,7 @@
+/*
+ * Lesson player state helpers: clamp the current card index into range
+ * and return the card at a given index for the active lesson.
+ */
 import { LessonCard } from '@/types/content';
 
 /** Clamps a card index into [0, cardCount - 1], or 0 when there are no cards. */
