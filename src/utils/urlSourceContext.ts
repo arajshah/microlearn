@@ -1,3 +1,7 @@
+/*
+ * Adapts an extracted URL source into roadmap source context and formats
+ * the source sections into text the lesson prompts can use.
+ */
 import {
   ExtractedUrlSource,
   RoadmapSourceContext,
