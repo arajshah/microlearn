@@ -1,3 +1,7 @@
+/*
+ * Converts a lesson card into plain text context for the tutor, so the
+ * tutor can answer questions about the card the learner is viewing.
+ */
 import { LessonCard } from '@/types/content';
 
 export function cardToTutorContext(card: LessonCard | null | undefined): string {
