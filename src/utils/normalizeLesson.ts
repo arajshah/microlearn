@@ -1,3 +1,7 @@
+/*
+ * Normalizes lesson payloads and cards from the backend into the shapes
+ * the lesson player expects, repairing malformed cards along the way.
+ */
 import {
   GeneratedLesson,
   Lesson,
