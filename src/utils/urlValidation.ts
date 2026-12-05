@@ -1,3 +1,8 @@
+/*
+ * Validates URLs pasted as lesson sources: checks the shape, rejects
+ * private and local URLs, and rejects hosts and media the reader cannot
+ * handle.
+ */
 import {
   UrlExtractionErrorCode,
   UrlValidation,
