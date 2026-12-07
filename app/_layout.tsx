@@ -1,3 +1,5 @@
+// Root layout: mounts every app-wide provider and registers the modal screens.
+
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import React from 'react';
