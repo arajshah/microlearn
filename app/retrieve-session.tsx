@@ -1,3 +1,5 @@
+// Retrieval session screen: rates each recalled item and summarizes the session.
+
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useMemo, useRef, useState } from 'react';
