@@ -1,3 +1,5 @@
+// Saved screen: bookmarked cards and saved lessons.
+
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import React from 'react';
