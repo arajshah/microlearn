@@ -1,3 +1,5 @@
+// Search screen: find lessons and cards across the library.
+
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import React, { useCallback, useMemo, useState } from 'react';
