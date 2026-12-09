@@ -1,3 +1,5 @@
+// Review screen: spaced-repetition flashcard review session.
+
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import { useRouter } from 'expo-router';
