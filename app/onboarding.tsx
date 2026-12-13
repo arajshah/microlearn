@@ -1,4 +1,5 @@
 // Onboarding screen: first-run setup that picks subjects and starting levels.
+// Saves selected preferences before returning to the home screen.
 
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
