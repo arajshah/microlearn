@@ -1,4 +1,5 @@
 // Renders lesson diagrams (flow diagrams) with the app theme.
+// Selects layouts by diagram kind and supports selectable ASCII diagrams.
 
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
