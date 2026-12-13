@@ -1,4 +1,5 @@
 // Diagnostic screen: opening assessment that seeds mastery and awards XP.
+// Submits timed answers to the server and displays strengths and weaknesses.
 
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
