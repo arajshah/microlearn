@@ -1,4 +1,5 @@
 // Thin progress bar showing lesson progress from 0 to 1.
+// Clamps the fill fraction and supports custom colors and height.
 
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
