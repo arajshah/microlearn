@@ -1,4 +1,5 @@
 // Lightning round screen: quick-fire quiz questions that award XP.
+// Shuffles interactive lesson cards by day for a 60-second round.
 
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
