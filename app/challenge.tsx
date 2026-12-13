@@ -1,4 +1,5 @@
 // Challenge screen: quiz rounds that award XP.
+// Records the daily result and awards the bonus only on the first completion.
 
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
