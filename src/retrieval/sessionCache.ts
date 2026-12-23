@@ -1,3 +1,4 @@
+// Stores one retrieval session in memory and clears it when consumed by matching session ID.
 import type { ServerRetrievalItem, ServerRetrievalSession } from '@/services/microlearnServer';
 
 let cache: {
