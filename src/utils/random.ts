@@ -1,5 +1,6 @@
 /** Deterministic pseudo-random helpers used for the daily challenge.
     Seeded from a string hash so the same day always yields the same challenge. */
+// The helpers combine FNV-1a string hashing, a Mulberry32 generator, and Fisher-Yates shuffling.
 
 /** FNV-1a hash of a string → 32-bit unsigned int seed. */
 export function seedFromString(s: string): number {
