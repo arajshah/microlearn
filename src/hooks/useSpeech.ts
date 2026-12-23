@@ -1,4 +1,5 @@
 // Provides a React hook for text-to-speech playback and speaking state using Expo Speech.
+// Stops speech on unmount and clears speaking state when playback ends or fails.
 import * as Speech from 'expo-speech';
 import { useCallback, useEffect, useState } from 'react';
 
