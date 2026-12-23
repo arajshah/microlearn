@@ -1,3 +1,4 @@
+// Tracks the system reduced-motion accessibility preference and subscribes to changes.
 import { useEffect, useState } from 'react';
 import { AccessibilityInfo } from 'react-native';
 
