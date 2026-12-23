@@ -2,6 +2,7 @@
  * XP earned for completing a lesson: a base award plus a per-card bonus
  * for each graded card in the lesson.
  */
+// The lessonXp helper awards 10 XP plus 5 XP for each graded card.
 import { Lesson } from '@/types/content';
 import { countGradedCards } from '@/utils/cards';
 
