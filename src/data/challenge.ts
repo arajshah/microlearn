@@ -1,3 +1,4 @@
+// Daily challenge definitions and rewards.
 /**
  * Daily challenge builder: picks a stable, date-seeded set of mixed
  * questions from the learner's generated lessons, round-robin across
