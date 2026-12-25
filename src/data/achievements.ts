@@ -1,3 +1,4 @@
+// Achievement definitions and unlock thresholds.
 /**
  * Local fallback achievement badges, derived from the learner's progress
  * snapshot (completed lessons, XP, streaks). Used when server achievements
