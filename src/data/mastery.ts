@@ -1,3 +1,4 @@
+// Mastery levels and progression thresholds.
 /**
  * Learner mastery scale (1 = brand new, 5 = expert) and the lesson sizing
  * tiers it drives: card counts, durations, and depth of explanation.
