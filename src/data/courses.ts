@@ -1,3 +1,4 @@
+// Course catalog entries shown to learners.
 /**
  * Compatibility re-exports for the old static course data module.
  * Built-in lessons were removed in favour of AI-generated lessons, so the
