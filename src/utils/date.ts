@@ -1,3 +1,4 @@
+// Date formatting helpers for lesson scheduling.
 /**
  * Small date helpers: local day keys (YYYY-MM-DD), day arithmetic, and a
  * time-of-day greeting used across the app.
