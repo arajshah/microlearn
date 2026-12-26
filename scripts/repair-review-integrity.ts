@@ -1,4 +1,5 @@
 #!/usr/bin/env npx tsx
+// Reports invalid review material, and soft-deletes it only with --apply.
 import Database from 'better-sqlite3';
 import { loadConfig } from '../server/src/config';
 import { repairInvalidReviewMaterial } from '../server/src/retrieval/reviewIntegrityRepair';
