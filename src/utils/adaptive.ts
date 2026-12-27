@@ -2,6 +2,7 @@
  * Mastery recommendation: nudge the learner's self-reported mastery level
  * up or down based on how much of the subject they have already completed.
  * The suggestion moves by at most one level.
+ * Progress is the share of the subject already mastered.
  */
 import { MasteryLevel } from '@/data/mastery';
 
