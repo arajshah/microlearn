@@ -1,4 +1,5 @@
 // Concept, skill, and weakness tags for lesson cards, with adaptive-learning fallbacks.
+// Stopwords are excluded when tags are derived from card text.
 import { CognitiveLevel, EstimatedDifficulty, LessonCard } from '@/types/content';
 
 const STOPWORDS = new Set([
