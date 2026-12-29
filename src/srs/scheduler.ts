@@ -1,3 +1,4 @@
+// Spaced-repetition scheduling for reviewable cards, with ease and interval tracked per item.
 import { QuizCard, SubjectId, TrueFalseCard, FillBlankCard } from '@/types/content';
 import { addDays, dayKey } from '@/utils/date';
 
