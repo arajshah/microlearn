@@ -1,4 +1,5 @@
 // Course catalog entries shown to learners.
+// Subject lookups are re-exported from the subjects module.
 /**
  * Compatibility re-exports for the old static course data module.
  * Built-in lessons were removed in favour of AI-generated lessons, so the
