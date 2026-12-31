@@ -1,4 +1,5 @@
 // Subject list and display metadata.
+// Each subject entry carries display colors and an icon name.
 /**
  * Module: the subject catalogue shown in the Create UI, plus helpers to
  * look a subject up and measure progress within it.
