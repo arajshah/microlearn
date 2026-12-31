@@ -1,4 +1,5 @@
 // Mastery levels and progression thresholds.
+// Mastery levels run from 1 for beginners to 5 for experts.
 /**
  * Learner mastery scale (1 = brand new, 5 = expert) and the lesson sizing
  * tiers it drives: card counts, durations, and depth of explanation.
