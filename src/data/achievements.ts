@@ -1,4 +1,5 @@
 // Achievement definitions and unlock thresholds.
+// Progress toward each badge is reported as a fraction between 0 and 1.
 /**
  * Local fallback achievement badges, derived from the learner's progress
  * snapshot (completed lessons, XP, streaks). Used when server achievements
