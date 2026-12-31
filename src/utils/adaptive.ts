@@ -3,6 +3,7 @@
  * up or down based on how much of the subject they have already completed.
  * The suggestion moves by at most one level.
  * Progress is the share of the subject already mastered.
+ * The recommendation never goes below level 1 or above level 5.
  */
 import { MasteryLevel } from '@/data/mastery';
 
