@@ -4,6 +4,7 @@
  * time-of-day greeting used across the app.
  */
 // Uses local calendar dates and rounds elapsed time to whole days.
+// The greeting helper is based on the local time of day.
 /** Returns a local YYYY-MM-DD key for a given date (defaults to now). */
 export function dayKey(d: Date = new Date()): string {
   const y = d.getFullYear();
