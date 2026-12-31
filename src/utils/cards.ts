@@ -1,5 +1,6 @@
 // Card helpers: which lesson cards are interactive or graded, and how to grade them.
 // Quiz-style cards are checked for valid options before grading.
+// Quiz options must be present before a card can be graded.
 import {
   LessonCard,
   MatchingCard,
